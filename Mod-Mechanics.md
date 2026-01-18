@@ -12,7 +12,7 @@ Much of the granularity in the scaling system is not calculated in discrete stag
 **In summary, the percentage of** `Player level` divided by `Player level cap` **dictates the progression of the player, and much of the following values and overall configuration rely HEAVILY on this percentage.**
 
 ### Global Configuration
-The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options have the **HIGHEST** priority and any relevant datapack values that branch from these options.
+The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options by their nature affect overall gameplay, thus having the **HIGHEST** priority and any relevant datapack values that branch from these options. For finer control on a per mob basis and their attributes, refer to [Datapack Documentation](https://github.com/denialpan/danshardermobs/wiki/Datapack-Documentation).
 
 | Config Option | Type | Default | Description |
 | ------------- | ---- | ------- | ----------- |
@@ -27,3 +27,4 @@ The following config values are able to be edited in-game through the mod's appr
 | Player scaling range | int | `figuring it out` | Amount of levels a player can gain/lose through normal gameplay. **This option is not used for player death losing levels**
 | Player % lose levels on death | double | `figuring it out` | Percent of current level amount of levels to lose on death. |
 | Player max lose levels on death | int | `figuring it out` | Maximum amount of levels to lose. This effectively clamps the `Player % lose levels on death` after its calculation.|
+| Player 
