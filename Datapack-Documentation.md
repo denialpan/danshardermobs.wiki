@@ -12,22 +12,22 @@ At the moment of beta development, some of these datapack individual file proper
  ├── pack.mcmeta/
  └── data/
      └── danshardermobs/
-         ├── hostile/
-         │   ├── default.json
-         │   ├── minecraft/
-         │   │   └── cow.json
-         │   └── cataclysm/
-         │       └── ender_golem.json
          ├── effects/
          ├── enchantments/
          ├── armor/
-         └── weapons/
+         ├── weapons/
+         └── hostile/
+             ├── default.json
+             ├── minecraft/
+             │   └── cow.json
+             └── cataclysm/
+                 └── ender_golem.json
 ```
 
 ## Datapack Format
-A `default.json` should be present in root directory of each category to aid in repetition if values across configuration are the same. If this file is not present, values will default to mod values. Adding/registering mobs, effects, enchantments, armor, and weapons follow the same method in their respective folder, being <mod id>/<mod item>.json. 
+A `default.json` should be present in root directory of each category to aid repetitive values across configurations. If this file is not present, values will default to mod internally set values.
 
-For example, to register the Ender Golem entity from [L_Ender's Cataclysm](https://modrinth.com/mod/l_enders-cataclysm), the mod id is `cataclysm` should be created as a folder in `hostile`, and the entity id `ender_golem` should be created as a `.json` file:
+Adding/registering mobs, effects, enchantments, armor, and weapons follow the same method in their respective folder, being <mod id>/<mod item>.json. For example, to register the Ender Golem entity from [L_Ender's Cataclysm](https://modrinth.com/mod/l_enders-cataclysm), the mod id is `cataclysm` should be created as a folder in `hostile`, and the entity id `ender_golem` should be created as a `.json` file in `cataclysm`:
 ```
 <datapack root>/
  ├── pack.png/
@@ -45,16 +45,18 @@ There are no deep checks for whether conditions naturally occur in vanilla gamep
 - a cow having infinite strength
 - a slime dropping a diamond chestplate with Infinity and Mending
 - a creeper wearing netherite armor (will not visually show, but will have those armor stats)
-- the ender dragon spawning with 10k health
+- the ender dragon spawning with 10,000 health
 
 With the obvious fact that these 5 scenarios occurring to be unique, `default.json` and specific `*.json` files can be created to alleviate some of these changes, or accentuate them even more so if wanted.
 
 ## Default Configuration Properties
-The following `default.json` examples provided each for category folder `hostile/`, `effects/`, `enchantments/`, `armor/`, `weapons/` lists all the current available properties respectively. Every subsequent json file defined in `<categorical folder>/<mod id>/<id>.json` will inherit these default values if not explicitly written in its `*.json`. However, values that are defined in its *.json **DO NOT** need to contain all properties.
+The following `default.json` examples for each categorical folder `hostile/`, `effects/`, `enchantments/`, `armor/`, `weapons/` lists all the current available properties respectively. Every subsequent json file defined in `<categorical folder>/<mod id>/<id>.json` will inherit these default values if not explicitly written in its `*.json`. However, values that are defined in its *.json **DO NOT** need to contain all properties. Values that are defined in the entity specific `.json` will override the value just for that entity.
 
 #### Example *.json that will suffice
 ```
 // hostile/minecraft/cow.json
+// this will make cow be marked as a boss
+// every other property will be from default.json
 {
   "is_boss": true
 }
