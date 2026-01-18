@@ -16,12 +16,14 @@ The following config values are able to be edited in-game through the mod's appr
 
 | Config Option | Type | Default | Description |
 | ------------- | ---- | ------- | ----------- |
-| Enable mob health scaling | boolean | `true` | Whether to modify mob health | 
-| Enable mob armor | boolean | `true` | Whether mobs can spawn with armor |
-| Enable mob effects | boolean | `true` | Whether mobs can spawn with effects | 
-| Enable mob weapons | boolean | `true` | Whether mobs can spawn with weapons. This does not affect vanilla behavior |
-| Enable mob enchantments | boolean | `true` | Whether mobs can spawn with enchanted equipment. This does not affect vanilla behavior |
+| Enable mob health scaling | boolean | `true` | Whether to modify mob health. | 
+| Enable mob armor | boolean | `true` | Whether mobs can spawn with armor. |
+| Enable mob effects | boolean | `true` | Whether mobs can spawn with effects. | 
+| Enable mob weapons | boolean | `true` | Whether mobs can spawn with weapons. This does not affect vanilla behavior. |
+| Enable mob enchantments | boolean | `true` | Whether mobs can spawn with enchanted equipment. This does not affect vanilla behavior. |
 | Enable mob illegal enchantments | boolean | `false` | Whether mobs can spawn with enchanted equipment that have vanilla conflicts, (i.e. Sharpness on a chestplate, or Infinity and Mending on a bow). **This option does NOT affect whether the player can enchant with conflicts.**
 | Enable always level up on boss kill | boolean | `true` | Whether to always level up on boss kill. This effectively skips the check of time-to-kill. |
-| Player level cap | integer | `figuring it out` | Max level a player can attain (similarly, the max level a mob can attain) |
- 
+| Player level cap | int| `figuring it out` | Max level a player can attain (similarly, the max level a mob can attain). |
+| Player scaling range | int | `figuring it out` | Amount of levels a player can gain/lose through normal gameplay. **This option is not used for player death losing levels**
+| Player % lose levels on death | double | `figuring it out` | Percent of current level amount of levels to lose on death. |
+| Player max lose levels on death | int | `figuring it out` | Maximum amount of levels to lose. This effectively clamps the `Player % lose levels on death` after its calculation.|
