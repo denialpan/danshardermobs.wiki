@@ -1,4 +1,4 @@
-## About
+# About
 
 The scaling system of the mod and subsequent datapack creations relies mainly on these three ideas
 - `Player level cap`: maximum level the player can attain.
@@ -11,8 +11,10 @@ Much of the granularity in the scaling system is not calculated in discrete stag
 
 **In summary, the percentage of** `Player level` divided by `Player level cap` **dictates the progression of the player, and much of the following values and overall configuration rely HEAVILY on this percentage.**
 
-### Global Configuration
-The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options affect overall gameplay, thus having the **HIGHEST** priority and any relevant datapack values that branch from these options. For finer control on a per mob basis and their attributes, refer to [Datapack Documentation](https://github.com/denialpan/danshardermobs/wiki/Datapack-Documentation).
+## Global Configuration
+The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options affect overall gameplay, thus having the **HIGHEST** priority and over any relevant datapack values that branch from these options. For finer control on a per mob basis and their attributes, refer to [Datapack Documentation](https://github.com/denialpan/danshardermobs/wiki/Datapack-Documentation).
+
+_Note: `???` indicates uncertainty in setting a proper default value for out-of-the-box balancing at the current moment of development._
 
 | Config | Type | Default | Description |
 | ------------- | ---- | ------- | ----------- |
