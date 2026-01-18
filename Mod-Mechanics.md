@@ -32,8 +32,12 @@ The following config values are able to be edited in-game through the mod's appr
 
 On a technical level, the scaling system uses EWMA to normalize the average time-to-kill based on player performance, then applying a bounded z-score feedback function to adjust as more datapoints are introduced. Those familiar with EWMA and Guassian formulas may recognize the extreme simplification for the following configuration options. Modifying these values will drastically change how the game feels and adapts to the player, making it entirely possible to achieve any sort of scaling system desired.
 
-| Advanced Config | Type | Default | Description | 
-| --------------- | ---- | ------- | ----------- |
-
 _Note: no datapack property branches from these values; this purely mathematical as if plugging different values into an equation._
 
+| Advanced Config | Type | Default | Description | 
+| --------------- | ---- | ------- | ----------- |
+| Z clamp | double | `2.0` | Clamps the strength of gaining/losing levels upon kills |
+| Z bias | double | `0.4` | Shifts the central point of the scaling curve, either in favor of gaining/losing levels | 
+| EWMA samples | int | `7` | Number of recent datapoints to account for in determining the average scaling calculation |
+| Z curve exponent | double | `0.85` | Sets the aggressiveness of scaling as player performance deviates |
+| Variance floor | double | `0.25` | Prevents scaling overreaction to outliers if recent performance has been consistent |
