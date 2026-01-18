@@ -30,8 +30,10 @@ The following config values are able to be edited in-game through the mod's appr
 | Player lose levels multiplier | double | `???` | Multiplier of towards the losing of levels. Often times the base losing level may be small, so a multiplier may help in decreasing larger levels. | 
 | Minimum % mob level to count | double | `???` | Minimum % mob level to count towards scaling upon kill. This helps to mitigate farming low level thus weaker mobs to scale faster |
 
-The following configuration options are more advanced, and will drastically change the adaptation of the scaling system to player performance. This system is based off of 
+On a technical level, the scaling system uses EWMA to normalize the average time-to-kill based on player performance, then applying a bounded z-score feedback function to adjust as more datapoints are introduced. Those familiar with EWMA and Guassian formulas may recognize the extreme simplification for the following configuration options. Modifying these values will drastically change how the game feels and adapts to the player, making it entirely possible to achieve any sort of scaling system desired.
 
 | Advanced Config | Type | Default | Description | 
 | --------------- | ---- | ------- | ----------- |
-|wasd
+
+_Note: no datapack property branches from these values; this purely mathematical as if plugging different values into an equation._
+
