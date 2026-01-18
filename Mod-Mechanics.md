@@ -10,3 +10,18 @@ Much of the granularity in the scaling system is not calculated in discrete stag
 **Alternatively** to implement "stages" of the game, there are properties available to simulate min/max player level % requirements and relatively maintain its gameplay intention by the datapack author even with varying `Player level cap` values.
 
 **In summary, the percentage of** `Player level` divided by `Player level cap` **dictates the progression of the player, and much of the following values and overall configuration rely HEAVILY on this percentage.**
+
+### Global Configuration
+The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options have the **HIGHEST** priority and any relevant datapack values that branch from these options.
+
+| Config Option | Type | Default | Description |
+| ------------- | ---- | ------- | ----------- |
+| Enable mob health scaling | boolean | `true` | Whether to modify mob health | 
+| Enable mob armor | boolean | `true` | Whether mobs can spawn with armor |
+| Enable mob effects | boolean | `true` | Whether mobs can spawn with effects | 
+| Enable mob weapons | boolean | `true` | Whether mobs can spawn with weapons. This does not affect vanilla behavior |
+| Enable mob enchantments | boolean | `true` | Whether mobs can spawn with enchanted equipment. This does not affect vanilla behavior |
+| Enable mob illegal enchantments | boolean | `false` | Whether mobs can spawn with enchanted equipment that have vanilla conflicts, (i.e. Sharpness on a chestplate, or Infinity and Mending on a bow). **This option does NOT affect whether the player can enchant with conflicts.**
+| Enable always level up on boss kill | boolean | `true` | Whether to always level up on boss kill. This effectively skips the check of time-to-kill. |
+| Player level cap | integer | `figuring it out` | Max level a player can attain (similarly, the max level a mob can attain) |
+ 
