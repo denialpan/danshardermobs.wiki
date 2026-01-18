@@ -12,7 +12,7 @@ Much of the granularity in the scaling system is not calculated in discrete stag
 **In summary, the percentage of** `Player level` divided by `Player level cap` **dictates the progression of the player, and much of the following values and overall configuration rely HEAVILY on this percentage.**
 
 ### Global Configuration
-The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options by their nature affect overall gameplay, thus having the **HIGHEST** priority and any relevant datapack values that branch from these options. For finer control on a per mob basis and their attributes, refer to [Datapack Documentation](https://github.com/denialpan/danshardermobs/wiki/Datapack-Documentation).
+The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options affect overall gameplay, thus having the **HIGHEST** priority and any relevant datapack values that branch from these options. For finer control on a per mob basis and their attributes, refer to [Datapack Documentation](https://github.com/denialpan/danshardermobs/wiki/Datapack-Documentation).
 
 | Config Option | Type | Default | Description |
 | ------------- | ---- | ------- | ----------- |
