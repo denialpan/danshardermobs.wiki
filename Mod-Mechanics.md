@@ -14,7 +14,7 @@ Much of the granularity in the scaling system is not calculated in discrete stag
 ### Global Configuration
 The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options affect overall gameplay, thus having the **HIGHEST** priority and any relevant datapack values that branch from these options. For finer control on a per mob basis and their attributes, refer to [Datapack Documentation](https://github.com/denialpan/danshardermobs/wiki/Datapack-Documentation).
 
-| Config Option | Type | Default | Description |
+| Config | Type | Default | Description |
 | ------------- | ---- | ------- | ----------- |
 | Enable mob health scaling | boolean | `true` | Whether to modify mob health. | 
 | Enable mob armor | boolean | `true` | Whether mobs can spawn with armor. |
@@ -23,8 +23,15 @@ The following config values are able to be edited in-game through the mod's appr
 | Enable mob enchantments | boolean | `true` | Whether mobs can spawn with enchanted equipment. This does not affect vanilla behavior. |
 | Enable mob illegal enchantments | boolean | `false` | Whether mobs can spawn with enchanted equipment that have vanilla conflicts, (i.e. Sharpness on a chestplate, or Infinity and Mending on a bow). **This option does NOT affect whether the player can enchant with conflicts.**
 | Enable always level up on boss kill | boolean | `true` | Whether to always level up on boss kill. This effectively skips the check of time-to-kill. |
-| Player level cap | int| `figuring it out` | Max level a player can attain (similarly, the max level a mob can attain). |
-| Player scaling range | int | `figuring it out` | Amount of levels a player can gain/lose through normal gameplay. **This option is not used for player death losing levels**
-| Player % lose levels on death | double | `figuring it out` | Percent of current level amount of levels to lose on death. |
-| Player max lose levels on death | int | `figuring it out` | Maximum amount of levels to lose. This effectively clamps the `Player % lose levels on death` after its calculation.|
-| Player 
+| Player level cap | int| `???` | Max level a player can attain (similarly, the max level a mob can attain). |
+| Player scaling range | int | `???` | Amount of levels a player can gain/lose through normal gameplay. **This option is not used for player death losing levels**
+| Player % lose levels on death | double | `???` | Percent of current level amount of levels to lose on death. |
+| Player max lose levels on death | int | `???` | Maximum amount of levels to lose. This effectively clamps the `Player % lose levels on death` after its calculation.|
+| Player lose levels multiplier | double | `???` | Multiplier of towards the losing of levels. Often times the base losing level may be small, so a multiplier may help in decreasing larger levels. | 
+| Minimum % mob level to count | double | `???` | Minimum % mob level to count towards scaling upon kill. This helps to mitigate farming low level thus weaker mobs to scale faster |
+
+The following configuration options are more advanced, and will drastically change the adaptation of the scaling system to player performance. This system is based off of 
+
+| Advanced Config | Type | Default | Description | 
+| --------------- | ---- | ------- | ----------- |
+|wasd
