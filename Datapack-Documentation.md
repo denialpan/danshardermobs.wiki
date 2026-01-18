@@ -1,7 +1,7 @@
 # About
 To pair with the mod scaling system, datapack compatibility is heavily implemented in order to support content from other mods, as well as allow very fine control over individual components of the mod without explicit mod code support.
 
-At the moment of beta development, some of these datapack individual file properties may change, but the general file structure will ideally remain the same in the long run:
+**At the moment of beta development, some of these datapack individual file properties may change, but the general file structure will ideally remain the same in the long run:**
 
 ```
 // Quick datapack structure example to register cataclysm:ender_golem from L_Ender's Cataclysm to be scaled. 
@@ -70,9 +70,9 @@ The following `default.json` examples for each categorical folder `hostile/`, `e
   "player_level_percent_min": -1,
   "player_level_percent_max": -1,
   "player_level_scaling_kill_reward": 1.0,
-  "mob_min_health": -1,
-  "mob_max_health": -1,
-  "mob_health_scaling_multiplier": 1.0,
+  "mob_min_health": -1.0,
+  "mob_max_health": -1.0,
+  "mob_health_increments": 1,
   "mob_xp_reward_multiplier": 1.5,
   "mob_can_have_armor": true,
   "mob_can_have_weapons": true,
@@ -80,3 +80,17 @@ The following `default.json` examples for each categorical folder `hostile/`, `e
   "mob_can_have_enchantments": true
 }
 ```
+| Property | Type | Default | Description | 
+| -------- | ---- | ------- | ----------- |
+| disabled | boolean | `false` | Whether entity will be registered and affected by the mod |
+| is_boss | boolean | `false` | Whether the entity should be classified as a boss. See calculation |
+| player_level_percent_min | float | `-1.0` | Minimum player level % for the entity to begin scaling. See calculation | 
+| player_level_percent_min | float | `-1.0` | Maximum player level % for the entity to stop scaling. See calculation | 
+| mob_min_health | int | `-1.0` | Minimum amount of health that the mob can spawn with | 
+| mob_max_health | int | `-1.0` | Maximum amount of health that the mob can spawn with |
+| mob_health_increments| int | `1` | Amount of health to increment by per level. See calculation |
+| mob_xp_reward_multiplier | float | `1.5` | Multiplier towards base XP dropped |
+| mob_can_have_armor | boolean | `true` | Whether this entity can spawn with armor |
+| mob_can_have_weapons| boolean | `true` | Whether this entity can spawn with weapons. **This does not affect vanilla behavior.** |
+| mob_can_have_effects | boolean | `true` | Whether this entity can spawn with effects |
+| mob_can_have_enchantments | boolean | `true` | Whether this entity can spawn with enchanted equipment |
