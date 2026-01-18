@@ -9,7 +9,7 @@ To pair with the mod scaling system, datapack compatibility is heavily implement
 
 <datapack root>/
  ├── pack.png/
- ├── pack.mcmeta/
+ ├── pack.mcmeta
  └── data/
      └── danshardermobs/
          ├── effects/
@@ -31,7 +31,7 @@ Adding/registering mobs, effects, enchantments, armor, and weapons follow the sa
 ```
 <datapack root>/
  ├── pack.png/
- ├── pack.mcmeta/
+ ├── pack.mcmeta
  └── data/
      └── danshardermobs/
          ├── hostile/                        // type of content to register
