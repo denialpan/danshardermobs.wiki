@@ -1,1 +1,1 @@
-Find mod here: https://modrinth.com/mod/dhm
+https://modrinth.com/mod/dhm
