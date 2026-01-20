@@ -27,10 +27,13 @@ _Note: `???` indicates uncertainty in setting a proper default value for out-of-
 | Enable always level up on boss kill | boolean | `true` | Whether to always level up on boss kill. This effectively skips the check of time-to-kill. |
 | Player level cap | int| `???` | Max level a player can attain (similarly, the max level a mob can attain). |
 | Player scaling range | int | `???` | Amount of levels a player can gain/lose through normal gameplay. **This option is not used for player death losing levels**
-| Player % lose levels on death | double | `???` | Percent of current level amount of levels to lose on death. |
-| Player max lose levels on death | int | `???` | Maximum amount of levels to lose. This effectively clamps the `Player % lose levels on death` after its calculation.|
+| Player % lose levels death | double | `???` | Percent of current level amount of levels to lose on death. |
+| Player lose levels death cap | int | `???` | Maximum amount of levels to lose on death. This effectively clamps the `Player % lose levels death` after its calculation.|
 | Player lose levels multiplier | double | `???` | Multiplier of towards the losing of levels. Often times the base losing level may be small, so a multiplier may help in decreasing larger levels. | 
-| Minimum % mob level to count | double | `???` | Minimum % mob level to count towards scaling upon kill. This helps to mitigate farming low level thus weaker mobs to scale faster |
+| Player lose levels cap | int | `???` | Maximum amount of levels to lose when scaling naturally. |
+| Minimum % mob level to player | double | `???` | Minimum % mob level to count towards scaling upon kill. This helps to mitigate farming low level thus weaker mobs to scale faster |
+| Minimum mob level to player cap | int | `???` | Maximum amount of level difference that a mob can be below the player to count towards scaling upon kill |
+
 
 On a technical level, the scaling system uses EWMA to normalize the average time-to-kill based on player performance, then applying a bounded z-score feedback function to adjust as more datapoints are introduced. Those familiar with EWMA and Guassian formulas may recognize the extreme simplification for the following configuration options. Modifying these values will drastically change how the game feels and adapts to the player, making it entirely possible to achieve any sort of scaling system desired.
 
