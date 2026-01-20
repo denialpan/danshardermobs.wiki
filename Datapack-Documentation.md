@@ -27,7 +27,7 @@ To pair with the mod scaling system, datapack compatibility is heavily implement
 ## Datapack Format
 A `default.json` should be present in root directory of each category to aid repetitive values across configurations. If this file is not present, values will default to mod internally set values.
 
-Adding/registering mobs, effects, enchantments, armor, and weapons follow the same method in their respective folder, being <mod id>/<mod item>.json. For example, to register the Ender Golem entity from [L_Ender's Cataclysm](https://modrinth.com/mod/l_enders-cataclysm), the mod id is `cataclysm` should be created as a folder in `hostile`, and the entity id `ender_golem` should be created as a `.json` file in `cataclysm`:
+Adding/registering mobs, effects, enchantments, armor, and weapons follow the same method in their respective folder, being `<mod id>/<mod item>.json`. For example, to register the Ender Golem entity from [L_Ender's Cataclysm](https://modrinth.com/mod/l_enders-cataclysm), the mod id is `cataclysm` should be created as a folder in `hostile`, and the entity id `ender_golem` should be created as a `.json` file in `cataclysm`:
 ```
 <datapack root>/
  ├── pack.png
