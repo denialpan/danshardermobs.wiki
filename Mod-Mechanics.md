@@ -46,3 +46,16 @@ _Note: no datapack property branches from these values; this purely mathematical
 | EWMA samples | int | `7` | Number of recent datapoints to account for in determining the average scaling calculation |
 | Z curve exponent | double | `0.85` | Sets the aggressiveness of scaling as player performance deviates |
 | Variance floor | double | `0.25` | Prevents scaling overreaction to outliers if recent performance has been consistent |
+
+## Specific Calculations
+
+### PPP Chance
+Nearly all chanced-based occurrences are multiplied by the **Player Percent Progression**. Chance based occurrences are often denoted as `base_roll_chance`. As mentioned above, the PPP is calculated by the player's integer level divided by the player level cap. Provided is a comprehensive list of properties that utilize this value by multipling its chance against **PPP**.
+- Effect chance of appearing
+- Effect amplifier
+- Weapon chance of appearing
+- Armor chance of appearing
+- Enchantment chance of appearing
+- Enchantment level
+
+While **PPP** itself will never be greater than 1, there is no limit to what `base_roll_chance` and other chance based properties can be set at. This in itself can allow chances/levels to occur all the time or greater than vanilla. For example, an enchantment with `"base_roll_chance": 1000` with an item's `"enchantment_min_level": 100` with a PPP of 1% will make an item ALWAYS spawn with an enchantment level attribute greater than vanilla bounds.
