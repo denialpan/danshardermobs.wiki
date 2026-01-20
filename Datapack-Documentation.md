@@ -62,7 +62,7 @@ The following `default.json` examples for each categorical folder `hostile/`, `e
 }
 ```
 
-### hostile/default.json
+### `hostile/default.json`
 ```
 {
   "disabled": false,
@@ -102,3 +102,35 @@ The following `default.json` examples for each categorical folder `hostile/`, `e
 | mob_can_have_weapons| boolean | `true` | Whether this entity can spawn with weapons. **This does not affect vanilla behavior.** |
 | mob_can_have_effects | boolean | `true` | Whether this entity can spawn with effects |
 | mob_can_have_enchantments | boolean | `true` | Whether this entity can spawn with enchanted equipment |
+
+### `armor/default.json` AND `weapons/default.json`
+```
+{
+  "disabled": false,
+  "base_roll_chance": 0.25,
+  "drop_rate": 0.1,
+  "damage_percentage": 0.9,
+  "enchantable": true,
+  "player_level_percent_min": -1,
+  "player_level_percent_max": -1,
+  "enchantment_min_level": -1,
+  "enchantment_max_level": -1,
+  "ignore_enchantment_compatibility": false,
+  "blacklist_enchantments": [],
+  "tier": 1
+}
+```
+| Property | Type | Default | Description |
+| -------- | ---- | ------- | ----------- |
+| disabled | boolean | `false` | Whether item will be registered and affected by the mod |
+| base_roll_chance | float | `0.25` | Chance for the entity to spawn with this item |
+| drop_rate | float | `0.1` | Chance for equipped item to drop on entity death |
+| damage_percentage | float | `0.9` | Amount % of damage applied to item dropped on entity death |
+| enchantable | boolean | `true` | Whether item can be enchanted |
+| player_level_percent_min | float | `-1` | Minimum player level % for the entity to spawn with this item | 
+| player_level_percent_max | float | `-1` | Maximum player level % for the entity to spawn with this item |
+| enchantment_min_level | int | `-1` | Minimum enchantment level applied to item |
+| enchantment_max_level | int | `-1` | Maximum enchantment level applied to item |
+| ignore_enchantment_compatibility | boolean | `false` | Whether conflicting enchantmentments can be applied to item. This allows enchantments such as Sharpness applied to chestplates, and Infinity and Mending applied to a bow |
+| blacklist_enchantments | array | `[]` | Blacklist of enchantments that cannot be applied to item |
+| tier | int | `1` | Tier of item. Higher tiers will replace lower tiers when rolling for items | 
