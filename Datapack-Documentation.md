@@ -103,7 +103,43 @@ The following `default.json` examples for each categorical folder `hostile/`, `e
 | mob_can_have_effects | boolean | `true` | Whether this entity can spawn with effects |
 | mob_can_have_enchantments | boolean | `true` | Whether this entity can spawn with enchanted equipment |
 
+### `effects/default.json` AND `enchantments/default.json`
+```
+{
+  "disabled": false,
+  "base_roll_chance": 0.25
+}
+```
+
+| Property | Type | Default | Description |
+| -------- | ---- | ------- | ----------- |
+| disabled | boolean | `false` | Whether effect/enchantment will be registered and affected by the mod |
+| base_roll_chance | float | `0.25` | Chance for entity/item to spawn with effect/enchantment respectively |
+
 ### `armor/default.json` AND `weapons/default.json`
+**Armor and weapon configuration have a slightly different format than registering entities, effects, and enchantments**, in support of creating different variants of the same item. For example, a `minecraft:wooden_sword` can have two variants, one unenchantable with higher roll chance and another enchantable with lower roll chance. This changed format is the same for both `armor/<id>.json` and `weapons/<id>.json`.
+
+```
+// weapons/minecraft/wooden_sword.json
+{
+
+  "variants": [
+    // this variant CANNOT be enchantable and has a higher chance for mob to spawn with
+    {
+      "tier": 1,
+      "base_roll_chance": 0.7
+    },
+    // this variant CAN be enchantable and has a lower chance for mob to spawn with
+    {
+      "tier": 1,
+      "enchantable": true,
+      "base_roll_chance": 0.3
+    }
+  ]
+}
+```
+**However**, the `default.json` file can still be applied for each variant, if their properties are not specified. The changed format simply supports the adding of multiple variants for the same item.
+
 ```
 {
   "disabled": false,
@@ -132,5 +168,5 @@ The following `default.json` examples for each categorical folder `hostile/`, `e
 | enchantment_min_level | int | `-1` | Minimum enchantment level applied to item |
 | enchantment_max_level | int | `-1` | Maximum enchantment level applied to item |
 | ignore_enchantment_compatibility | boolean | `false` | Whether conflicting enchantmentments can be applied to item. This allows enchantments such as Sharpness applied to chestplates, and Infinity and Mending applied to a bow |
-| blacklist_enchantments | array | `[]` | Blacklist of enchantments that cannot be applied to item |
+| blacklist_enchantments | array | `[]` | Blacklist of enchantments that cannot be applied to item. The format is `<mod id>:<id>`|
 | tier | int | `1` | Tier of item. Higher tiers will replace lower tiers when rolling for items | 
