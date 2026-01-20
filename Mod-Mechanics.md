@@ -5,7 +5,7 @@ Much of the granularity in the scaling system is NOT calculated in discrete stag
 **Alternatively** to implement "stages" of the game, there are properties available to simulate min/max player level % requirements and relatively maintain its gameplay intention by the datapack author even with varying `Player level cap` values.
 
 ## Global Configuration
-The following config values are able to be edited in-game through the mod's appropriate mod menu. These config options affect overall gameplay, thus having the **HIGHEST** priority and over any relevant datapack values that branch from these options. For finer control on a per mob basis and their attributes, refer to [Datapack Documentation](https://github.com/denialpan/danshardermobs/wiki/Datapack-Documentation).
+The following config values are located in `danshardermobs-common.toml`. These config options affect overall gameplay, thus having the **HIGHEST** priority and over any relevant datapack values that branch from these options. For finer control on a per mob basis and their attributes, refer to [Datapack Documentation](https://github.com/denialpan/danshardermobs/wiki/Datapack-Documentation).
 
 _Note: `???` indicates uncertainty in setting a proper default value for out-of-the-box balancing at the current moment of development._
 
