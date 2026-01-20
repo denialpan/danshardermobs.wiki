@@ -28,7 +28,7 @@ _Note: `???` indicates uncertainty in setting a proper default value for out-of-
 | Minimum mob level to player cap | int | `???` | Maximum amount of level difference that a mob can be below the player to count towards scaling upon kill |
 
 
-On a technical level, the scaling system uses EWMA to normalize the average time-to-kill based on player performance, then applying a bounded z-score feedback function to adjust as more datapoints are introduced. Those familiar with EWMA and Guassian formulas may recognize the extreme simplification for the following configuration options. Modifying these values will drastically change how the game feels and adapts to the player, making it entirely possible to achieve any sort of scaling system desired.
+On a technical level, the scaling system uses EWMA to normalize the average time-to-kill based on player performance, then applying a bounded z-score feedback function to adjust as more datapoints are introduced. Those familiar with EWMA and Gaussian formulas may recognize the extreme simplification for the following configuration options. Modifying these values will drastically change how the game feels and adapts to the player, making it entirely possible to achieve any sort of scaling system desired.
 
 _Note: no datapack property branches from these values; this purely mathematical as if plugging different values into an equation._
 
