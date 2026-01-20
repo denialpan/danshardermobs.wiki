@@ -67,12 +67,16 @@ The following `default.json` examples for each categorical folder `hostile/`, `e
 {
   "disabled": false,
   "is_boss": false,
+  "boss_chance": 0.01,
+  "boss_health_multiplier": 2,
   "player_level_percent_min": -1,
   "player_level_percent_max": -1,
   "player_level_scaling_kill_reward": 1.0,
-  "mob_min_health": -1.0,
-  "mob_max_health": -1.0,
-  "mob_health_increments": 1,
+  "mob_min_health": -1,
+  "mob_max_health": -1,
+  "mob_effect_min_amplifier": -1,
+  "mob_effect_max_amplifier": -1,
+  "mob_health_increments": 1.0,
   "mob_xp_reward_multiplier": 1.5,
   "mob_can_have_armor": true,
   "mob_can_have_weapons": true,
@@ -84,10 +88,14 @@ The following `default.json` examples for each categorical folder `hostile/`, `e
 | -------- | ---- | ------- | ----------- |
 | disabled | boolean | `false` | Whether entity will be registered and affected by the mod |
 | is_boss | boolean | `false` | Whether the entity should be classified as a boss. See calculation |
+| boss_health_multiplier | float | `2.0` | Multiplier to final entity health calculation. Requires that entity is boss | 
 | player_level_percent_min | float | `-1.0` | Minimum player level % for the entity to begin scaling. See calculation | 
-| player_level_percent_min | float | `-1.0` | Maximum player level % for the entity to stop scaling. See calculation | 
+| player_level_percent_min | float | `-1.0` | Maximum player level % for the entity to stop scaling. See calculation |
+| player_level_scaling_kill_reward | float | `1.0` | Multiplier applied to player scaling reward |
 | mob_min_health | int | `-1.0` | Minimum amount of health that the mob can spawn with | 
 | mob_max_health | int | `-1.0` | Maximum amount of health that the mob can spawn with |
+| mob_effect_min_amplifier | int | `-1` | Minimum amplifier value for mob effects |
+| mob_effect_max_amplifier | int | `-1` | Maximum amplifier value for mob effects |
 | mob_health_increments| int | `1` | Amount of health to increment by per level. See calculation |
 | mob_xp_reward_multiplier | float | `1.5` | Multiplier towards base XP dropped |
 | mob_can_have_armor | boolean | `true` | Whether this entity can spawn with armor |
