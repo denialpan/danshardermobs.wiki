@@ -17,6 +17,8 @@ _Note: `???` indicates uncertainty in setting a proper default value for out-of-
 | Enable mob weapons | boolean | `true` | Whether mobs can spawn with weapons. This does not affect vanilla behavior. |
 | Enable mob enchantments | boolean | `true` | Whether mobs can spawn with enchanted equipment. This does not affect vanilla behavior. |
 | Enable mob illegal enchantments | boolean | `false` | Whether mobs can spawn with enchanted equipment that have vanilla conflicts, (i.e. Sharpness on a chestplate, or Infinity and Mending on a bow). **This option does NOT affect whether the player can enchant with conflicts.**
+| Random % chance mob weaker | double | `0.2` | Chance for mob to randomly spawn slightly weaker |
+| Random % amount mob weaker | double | `0.8` | Ranged amount % weaker when mob spawns weaker |
 | Enable always level up on boss kill | boolean | `true` | Whether to always level up on boss kill. This effectively skips the check of time-to-kill. |
 | Player level cap | int| `???` | Max level a player can attain (similarly, the max level a mob can attain). |
 | Player scaling range | int | `???` | Amount of levels a player can gain/lose through normal gameplay. **This option is not used for player death losing levels**
