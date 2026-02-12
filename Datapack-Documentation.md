@@ -1,11 +1,13 @@
 # About
 To pair with the mod scaling system, datapack compatibility is heavily implemented in order to support content from other mods, as well as allow very fine control over individual components of the mod without explicit mod code support.
 
-**At the moment of beta development, some of these datapack individual file properties may change, but the general file structure will ideally remain the same in the long run:**
+**Some of these datapack individual file properties may change, but the general file structure will ideally remain the same in the long run:**
+
+### Example datapack structure
 
 ```
 // Quick datapack structure example to register cataclysm:ender_golem from L_Ender's Cataclysm to be scaled. 
-// Or Minecraft's vanilla cow if you're feeling rambunctious.
+// Or Minecraft's vanilla cow.
 
 <datapack root>/
  ├── pack.png
